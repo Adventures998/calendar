@@ -1,139 +1,275 @@
+
 {
   "schedule": [
     {
       "name": "Wake",
       "time": "06:00-07:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/31.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/31.png",
+      "announcements": {
+        "start": "Good morning! It's time to wake up and start your day. Take your time getting out of bed.",
+        "halfway": "You've been up for half an hour now. Keep waking up and getting yourself ready for the day.",
+        "near_end": "You've got 7 minutes left before breakfast. Start finishing up and getting ready to eat."
+      }
     },
     {
       "name": "Breakfast",
       "time": "07:00-07:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/40.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/40.png",
+      "announcements": {
+        "start": "It's breakfast time! Sit down, enjoy your food and get some energy for the day ahead.",
+        "halfway": "You're halfway through breakfast. Enjoy the rest of your meal.",
+        "near_end": "You've got 7 minutes left to finish breakfast. Afterwards, it's time to get a little cleaning done."
+      }
     },
     {
       "name": "Clean",
       "time": "07:30-07:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/41.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/41.png",
+      "announcements": {
+        "start": "Time to get a little cleaning done. Let's get things nice and tidy.",
+        "halfway": "You're halfway through your cleaning time. Keep going, you're making progress.",
+        "near_end": "Just 7 minutes left to finish up. After this, it's time to get ready for work."
+      }
     },
     {
       "name": "Work Get Ready",
       "time": "07:45-08:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/13.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/13.png",
+      "announcements": {
+        "start": "It's time to get yourself ready for work. Make sure you've got everything you need before heading out.",
+        "halfway": "You're halfway through getting ready. Make sure everything is coming together.",
+        "near_end": "Just 7 minutes until you need to head off to work. Finish getting ready and gather your things."
+      }
     },
     {
       "name": "Work Travel",
       "time": "08:00-08:15",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/37.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/37.png",
+      "announcements": {
+        "start": "Time to make your journey to work. Have a safe trip.",
+        "halfway": "You're halfway through your journey to work. Keep going.",
+        "near_end": "You'll be arriving at work shortly. In 7 minutes, it's time to get started with your working day."
+      }
     },
     {
       "name": "Work",
       "time": "08:15-09:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/14.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/14.png",
+      "announcements": {
+        "start": "You've arrived at work. Time to settle in and get started with your first work session.",
+        "halfway": "You're halfway through this work session. Keep focused and make the most of your time.",
+        "near_end": "You've got 7 minutes left before your first work break. Start wrapping up what you're doing."
+      }
     },
     {
       "name": "Work Break",
       "time": "09:30-09:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/10.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/10.png",
+      "announcements": {
+        "start": "Time to step away from work for a little break. Give yourself a chance to recharge.",
+        "halfway": "You're halfway through your break. Hope you're enjoying the chance to switch off.",
+        "near_end": "Enjoy the last 7 minutes of your break. Then it's back to work for another session."
+      }
     },
     {
       "name": "Work",
       "time": "09:45-11:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/04.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/04.png",
+      "announcements": {
+        "start": "Break time is over. Let's get back to work and make some more progress.",
+        "halfway": "You're halfway through this work session. Keep up the good work.",
+        "near_end": "Just 7 minutes until your next break. Start finishing off what you're working on."
+      }
     },
     {
       "name": "Work Break",
       "time": "11:00-11:15",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/08.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/08.png",
+      "announcements": {
+        "start": "It's time for another short break from work. Take a moment to relax.",
+        "halfway": "You're halfway through your break. Enjoy a little time away from your tasks.",
+        "near_end": "You've got 7 minutes left to enjoy your break. Then it's time to get back to work."
+      }
     },
     {
       "name": "Work",
       "time": "11:15-12:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/04.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/04.png",
+      "announcements": {
+        "start": "Time to get back to work. Settle in and focus on your next tasks.",
+        "halfway": "You're halfway through this work session. Keep making progress.",
+        "near_end": "Just 7 minutes until lunchtime. Start wrapping up your work and get ready to enjoy a meal."
+      }
     },
     {
       "name": "Work Lunch",
       "time": "12:30-13:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/46.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/46.png",
+      "announcements": {
+        "start": "It's lunchtime! Take a proper break from work and enjoy your meal.",
+        "halfway": "You're halfway through your lunch break. Enjoy the time to relax and recharge.",
+        "near_end": "You've got 7 minutes left of lunchtime. Finish enjoying your meal before getting back to your afternoon routine."
+      }
     },
     {
       "name": "Clean",
       "time": "13:45-14:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/41.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/41.png",
+      "announcements": {
+        "start": "Time to get a little cleaning done before heading back to work.",
+        "halfway": "You're halfway through your cleaning time. Keep going.",
+        "near_end": "Just 7 minutes left to finish up. Then it's time to travel back to work."
+      }
     },
     {
       "name": "Work Travel",
       "time": "14:00-14:15",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/16.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/16.png",
+      "announcements": {
+        "start": "Time to make your journey back to work. Have a safe trip.",
+        "halfway": "You're halfway through your journey back. You'll be there soon.",
+        "near_end": "You'll be back at work shortly. In 7 minutes, it's time to start your afternoon work session."
+      }
     },
     {
       "name": "Work",
       "time": "14:15-15:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/35.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/35.png",
+      "announcements": {
+        "start": "Welcome back! It's time to get started with your afternoon work session.",
+        "halfway": "You're halfway through your afternoon work session. Keep going.",
+        "near_end": "You've got 7 minutes until your afternoon break. Start wrapping up your current tasks."
+      }
     },
     {
       "name": "Work Break",
       "time": "15:30-15:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/28.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/28.png",
+      "announcements": {
+        "start": "Time for a short afternoon break. Step away from work and give yourself a moment to recharge.",
+        "halfway": "You're halfway through your afternoon break. Take some time for yourself.",
+        "near_end": "Just 7 minutes left of your break. Then it's time for your final work session of the day."
+      }
     },
     {
       "name": "Work",
       "time": "15:45-17:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/04.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/04.png",
+      "announcements": {
+        "start": "Time to get back to work for your final session of the day. Let's get things finished.",
+        "halfway": "You're halfway through your final work session. You're getting closer to finishing for the day.",
+        "near_end": "Just 7 minutes until you're finished working for today. Start wrapping things up."
+      }
     },
     {
       "name": "Work End",
       "time": "17:00-17:15",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/18.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/18.png",
+      "announcements": {
+        "start": "That's work finished for today! Take a moment to wrap things up and get ready to leave.",
+        "halfway": "You're halfway through finishing up at work. Almost time to head home.",
+        "near_end": "Just 7 minutes until you can leave work behind and enjoy some time relaxing at home."
+      }
     },
     {
       "name": "Home Break",
       "time": "17:15-18:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/09.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/09.png",
+      "announcements": {
+        "start": "You're home! Take some time to relax and unwind after your working day.",
+        "halfway": "You're halfway through your time relaxing at home. Enjoy having some time to yourself.",
+        "near_end": "You've got 7 minutes left to relax before it's time to sit down for dinner."
+      }
     },
     {
       "name": "Dinner",
       "time": "18:00-19:15",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/23.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/23.png",
+      "announcements": {
+        "start": "It's dinner time! Sit down, enjoy your evening meal and take a proper break.",
+        "halfway": "You're halfway through dinner. Hope you're enjoying your meal.",
+        "near_end": "You've got 7 minutes left to enjoy dinner. Afterwards, it's time to get a little cleaning done."
+      }
     },
     {
       "name": "Clean",
       "time": "19:15-19:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/41.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/41.png",
+      "announcements": {
+        "start": "Time to get some cleaning done after dinner. Let's get things tidied up.",
+        "halfway": "You're halfway through your cleaning time. Keep going.",
+        "near_end": "Just 7 minutes left to finish cleaning. Then you can take another short break."
+      }
     },
     {
       "name": "Home Break",
       "time": "19:30-19:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/09.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/09.png",
+      "announcements": {
+        "start": "Time for a little break at home. Take a moment to relax before heading out.",
+        "halfway": "You're halfway through your short break. Enjoy the downtime.",
+        "near_end": "You've got 7 minutes left before it's time to get ready to travel to this evening's activity."
+      }
     },
     {
       "name": "Travel",
       "time": "19:45-20:00",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/38.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/38.png",
+      "announcements": {
+        "start": "It's time to head out for this evening's planned activity. Have a safe journey.",
+        "halfway": "You're halfway through your journey. You'll be there soon.",
+        "near_end": "You're nearly there. In 7 minutes, it's time for this evening's planned activity."
+      }
     },
     {
       "name": "Event",
       "time": "20:00-21:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/02.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/02.png",
+      "announcements": {
+        "start": "Time for this evening's planned activity! Enjoy yourself.",
+        "halfway": "You're halfway through this evening's planned activity. Hope you're having a good time!",
+        "near_end": "You've got 7 minutes left of your evening activity. Afterwards, it's time to head home and relax."
+      }
     },
     {
       "name": "Home Break",
       "time": "21:30-21:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/42.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/42.png",
+      "announcements": {
+        "start": "You're home! Take a little time to relax after your evening activity.",
+        "halfway": "You're halfway through your short break at home. Take it easy.",
+        "near_end": "Just 7 minutes left before it's time to have some supper."
+      }
     },
     {
       "name": "Supper",
       "time": "21:45-22:15",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/11.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/11.png",
+      "announcements": {
+        "start": "It's time for supper. Enjoy a little something to eat before winding down for the night.",
+        "halfway": "You're halfway through supper. Enjoy the rest of your meal.",
+        "near_end": "You've got 7 minutes left to finish supper. Afterwards, it's time for your final cleaning task."
+      }
     },
     {
       "name": "Clean",
       "time": "22:15-22:30",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/27.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/27.png",
+      "announcements": {
+        "start": "Time to get your final cleaning task of the day done. Let's get everything ready for tomorrow.",
+        "halfway": "You're halfway through your final cleaning task. Nearly finished for the day.",
+        "near_end": "Just 7 minutes left to finish up. Then it's time to start getting ready for bed."
+      }
     },
     {
       "name": "Bedtime",
       "time": "22:30-22:45",
-      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/26.png"
+      "image": "https://raw.githubusercontent.com/Adventures998/calendar/main/pictures/26.png",
+      "announcements": {
+        "start": "It's bedtime! Start winding down, get comfortable and prepare for a good night's sleep.",
+        "halfway": "You're halfway through your bedtime routine. Take your time settling in for the night.",
+        "near_end": "You've got 7 minutes left before your day is complete. Get comfortable, switch off and have a good night's sleep."
+      }
     }
   ]
 }
