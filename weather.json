@@ -1,7 +1,7 @@
 {
   "latitude": 50.79918,
   "longitude": -0.5374603,
-  "generationtime_ms": 1.4318227767944336,
+  "generationtime_ms": 0.4316568374633789,
   "utc_offset_seconds": 0,
   "timezone": "Europe/London",
   "timezone_abbreviation": "GMT",
@@ -16,13 +16,13 @@
     "weathercode": "wmo code"
   },
   "current_weather": {
-    "time": "2026-12-29T05:15",
+    "time": "2026-12-29T13:45",
     "interval": 900,
-    "temperature": 8.0,
-    "windspeed": 13.7,
-    "winddirection": 261,
-    "is_day": 0,
-    "weathercode": 1
+    "temperature": 10.9,
+    "windspeed": 15.8,
+    "winddirection": 243,
+    "is_day": 1,
+    "weathercode": 51
   },
   "daily_units": {
     "time": "iso8601",
@@ -42,40 +42,40 @@
       "2027-01-04"
     ],
     "temperature_2m_max": [
-      11.8,
-      11.2,
-      6.5,
+      11.6,
+      11.6,
+      6.2,
       9.4,
       6.0,
       5.3,
       8.4
     ],
     "temperature_2m_min": [
-      5.0,
-      3.6,
-      3.1,
+      5.3,
+      4.5,
+      3.3,
       3.4,
       1.4,
       -0.2,
       -3.8
     ],
     "precipitation_sum": [
-      0.0,
-      13.1,
       0.3,
+      2.6,
+      3.3,
       13.5,
       0.0,
       0.0,
-      4.1
+      12.55
     ],
     "windspeed_10m_mean": [
-      17.3,
-      18.8,
-      17.2,
+      18.0,
+      18.0,
+      18.3,
       23.3,
       11.4,
       18.8,
-      21.1
+      21.2
     ]
   }
 }
